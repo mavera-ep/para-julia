@@ -69,7 +69,7 @@ h1{text-shadow:0 2px 12px #0006;font-size:38px}
 @keyframes up{to{transform:translateY(-60vh) rotate(25deg);opacity:0}}
 @media(min-width:600px){.grid{grid-template-columns:repeat(5,1fr)}}
 .door.big{grid-column:span 2!important;aspect-ratio:auto!important;font-size:20px}
-.door span{background:#0000004d;border-radius:10px;padding:2px 8px;font-size:20px}
+.door span{white-space:nowrap;background:#0000004d;border-radius:10px;padding:2px 8px;font-size:20px}
 .door:nth-child(3n) span{background:#fff6e6e6;color:#7a1622;text-shadow:none}
 .door.open span{background:none}
 </style></head><body><div class="snow"></div>
@@ -87,7 +87,7 @@ const seen=JSON.parse(localStorage.getItem('jseen')||'[]');
 const g=document.getElementById('g');
 DAYS.forEach(([d,o])=>{const b=document.createElement('button');b.className='door'+(d==31?' big':'')+(unlocked(d)?(seen.includes(d)?' open':''):' locked');
 const t=today();if(t==='2026-12-'+String(d).padStart(2,'0'))b.classList.add('today');
-b.innerHTML='<span>'+(d==31?'31 · Gran final ✨':d==24?'24 🎄':d==12?'12 ❤️':d)+'</span>';b.style.animationDelay=(d*25)+'ms';b.onclick=()=>{if(unlocked(d)&&!b.classList.contains('open')){b.classList.add('opening');hearts();setTimeout(()=>{b.classList.remove('opening');openD(d,o,b)},450)}else openD(d,o,b)};g.appendChild(b)});
+b.innerHTML='<span>'+(d==31?'31 ✨ Final':d==24?'24':d==12?'12':d)+'</span>';b.style.animationDelay=(d*25)+'ms';b.onclick=()=>{if(unlocked(d)&&!b.classList.contains('open')){b.classList.add('opening');hearts();setTimeout(()=>{b.classList.remove('opening');openD(d,o,b)},450)}else openD(d,o,b)};g.appendChild(b)});
 function openD(d,o,b){const c=document.getElementById('cd');let h='<button class="x" onclick="cl()">×</button>';
 if(!unlocked(d)){h+='<h2>'+d+' de diciembre</h2><p class="lockmsg">Todavía no, princesa 🙈<br>Esta se abre el '+d+' de diciembre.</p>'}
 else{if(!seen.includes(d)){seen.push(d);localStorage.setItem('jseen',JSON.stringify(seen))}b.classList.add('open');
