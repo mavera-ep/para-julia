@@ -1,0 +1,114 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Para Julia ♥</title><meta name="robots" content="noindex"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#5a0e1a;--red:#a51d2d;--pine:#163f2c;--pine2:#22573d;--gold:#d8b26a;--gold2:#f3dca4;--cream:#fbf3e4;--ink:#2b1610}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+body{font-family:Inter,sans-serif;color:var(--ink);min-height:100vh;padding:28px 16px 64px;background:radial-gradient(120% 60% at 50% -10%,#8e1c2c 0,var(--wine) 55%,#3a0811 100%) fixed}
+.snow{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#ffffff90 1.4px,transparent 2px),radial-gradient(#ffffff50 1px,transparent 1.5px);background-size:70px 70px,41px 41px;animation:f 22s linear infinite;opacity:.45}
+@keyframes f{to{background-position:0 700px,0 410px}}
+header{text-align:center;color:var(--cream);margin-bottom:20px;position:relative}
+header small{letter-spacing:.32em;text-transform:uppercase;font-size:10.5px;color:var(--gold);font-weight:600}
+h1{font-family:Fraunces,serif;font-size:44px;line-height:1.05;margin:10px 0 4px;background:linear-gradient(180deg,#fff7e8,var(--gold2) 70%,var(--gold));-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 2px 10px #0007)}
+header p{font-family:Caveat,cursive;font-size:25px;color:#ffd6cf}
+.orn{display:flex;align-items:center;gap:10px;justify-content:center;color:var(--gold);margin:6px auto 0;max-width:240px}
+.orn:before,.orn:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}.orn:after{transform:scaleX(-1)}
+.count{display:inline-block;margin-top:12px;padding:6px 14px;border:1px solid #d8b26a66;border-radius:30px;color:var(--gold2);font-size:12.5px;background:#0002;backdrop-filter:blur(4px)}
+.lights{display:flex;justify-content:space-between;max-width:520px;margin:0 auto 14px;padding:0 8px;position:relative}
+.lights:before{content:"";position:absolute;left:0;right:0;top:-4px;height:10px;border-bottom:1.5px solid #0006;border-radius:0 0 50% 50%}
+.lights i{width:9px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold);animation:tw 1.3s infinite alternate}
+.lights i:nth-child(3n){background:#ff6b78;box-shadow:0 0 12px #ff6b78;animation-delay:.45s}
+.lights i:nth-child(3n+1){background:#7ee8a8;box-shadow:0 0 12px #7ee8a8;animation-delay:.9s}
+@keyframes tw{to{opacity:.35}}
+.board{background:#c49462 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='6'%3E%3Ccircle cx='1' cy='1' r='.8' fill='%23000' opacity='.14'/%3E%3C/svg%3E");border:9px solid #4a2d16;box-shadow:inset 0 0 18px #0005,0 12px 30px #0006;border-radius:12px;padding:16px 10px 10px;display:flex;justify-content:center;gap:6px;margin:0 auto 26px;max-width:520px}
+.board img{width:31%;aspect-ratio:3/4;object-fit:cover;background:#fff;padding:5px 5px 18px;box-shadow:0 6px 12px #0006;position:relative}
+.board img:nth-child(1){transform:rotate(-5deg)}.board img:nth-child(2){transform:rotate(2deg) translateY(-4px)}.board img:nth-child(3){transform:rotate(5deg)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;max-width:520px;margin:auto;position:relative}
+.door{aspect-ratio:1;border:0;border-radius:14px;cursor:pointer;position:relative;overflow:hidden;color:#fff;opacity:0;animation:in .55s cubic-bezier(.2,.9,.3,1.2) forwards;
+background:linear-gradient(145deg,var(--pine2),var(--pine));box-shadow:inset 0 1px 0 #ffffff30,inset 0 -6px 12px #0003,0 6px 14px #0005;transition:transform .2s}
+.door:nth-child(3n+2){background:linear-gradient(145deg,#c22a3c,#8c1424)}
+.door:nth-child(3n){background:linear-gradient(145deg,#fffaf0,#efe0c3);color:var(--wine)}
+.door:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:13%;transform:translateX(-50%);background:linear-gradient(90deg,#b88d3e,var(--gold2),#b88d3e)}
+.door:after{content:"";position:absolute;top:50%;left:0;right:0;height:13%;transform:translateY(-50%);background:linear-gradient(#b88d3e,var(--gold2),#b88d3e)}
+.door span{position:relative;z-index:2;display:inline-grid;place-items:center;min-width:38px;height:38px;padding:0 8px;border-radius:19px;font-family:Fraunces,serif;font-size:19px;font-weight:600;white-space:nowrap;background:inherit;box-shadow:0 0 0 2px var(--gold),0 3px 8px #0004}
+.door:nth-child(3n) span{background:var(--cream)}
+.door:nth-child(3n+1) span{background:var(--pine)}.door:nth-child(3n+2) span{background:#9c1a2b}
+.door.big{grid-column:span 2;aspect-ratio:auto}
+.door.big span{font-size:18px}
+.door.locked{filter:saturate(.75) brightness(.85)}
+.door.locked:after{}
+.door .lk{position:absolute;right:6px;top:5px;font-size:10px;z-index:3;opacity:.8}
+.door.open{background:var(--cream)!important;box-shadow:inset 0 0 0 2px var(--gold),0 4px 10px #0004}
+.door.open:before,.door.open:after{display:none}
+.door.open span{background:none!important;box-shadow:none;color:var(--red)}
+.door.open .lk{display:none}
+.door:active{transform:scale(.94)}
+.door.today{animation:in .55s forwards,glow 1.8s 1s infinite}
+@keyframes glow{50%{box-shadow:0 0 0 3px var(--gold),0 0 26px var(--gold);transform:scale(1.04)}}
+@keyframes in{from{opacity:0;transform:translateY(16px) scale(.9)}to{opacity:1;transform:none}}
+.door.opening{animation:lift .5s cubic-bezier(.5,0,.3,1) forwards}
+@keyframes lift{40%{transform:scale(1.12) rotate(-3deg)}100%{transform:scale(.2) rotate(8deg);opacity:0}}
+.modal{position:fixed;inset:0;background:#1a0408cc;backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
+.modal.on{display:flex}
+.card{background:var(--cream);border-radius:20px;max-width:440px;width:100%;max-height:90vh;overflow:auto;padding:0 0 22px;text-align:center;position:relative;box-shadow:0 30px 80px #000a;animation:pop .5s cubic-bezier(.2,1.3,.4,1)}
+@keyframes pop{from{transform:scale(.7) translateY(50px);opacity:0}}
+.top{background:linear-gradient(135deg,var(--pine2),var(--pine));color:var(--cream);padding:22px 18px 18px;border-bottom:3px solid var(--gold);position:relative}
+.top .day{font-family:Fraunces,serif;font-size:54px;line-height:1;color:var(--gold2)}
+.top .mo{letter-spacing:.3em;font-size:11px;text-transform:uppercase;color:var(--gold);margin-top:4px}
+.x{position:absolute;right:10px;top:8px;width:34px;height:34px;border-radius:50%;font-size:20px;background:#ffffff1f;border:0;color:#fff;z-index:3}
+.body{padding:16px 18px 0}
+.tag{display:inline-block;background:var(--red);color:#fff;border-radius:20px;padding:4px 14px;font-size:12px;font-weight:600;letter-spacing:.04em;margin-top:10px}
+.pol{background:#fff;padding:9px 9px 34px;box-shadow:0 8px 20px #0003;margin:10px auto 16px;width:86%;transform:rotate(-2deg)}
+.pol+.pol{transform:rotate(2deg);margin-top:-6px}
+.pol img{width:100%;display:block}
+.card video{width:100%;border-radius:12px;margin:6px 0 14px;box-shadow:0 6px 16px #0003}
+.msg{font-family:Caveat,cursive;font-size:30px;line-height:1.15;color:var(--ink);margin:8px 4px 14px}
+.vale{border:2px dashed var(--red);border-radius:14px;padding:16px 14px 14px;margin:12px 0;background:#fff;position:relative}
+.vale:before,.vale:after{content:"";position:absolute;top:50%;width:18px;height:18px;border-radius:50%;background:var(--cream);transform:translateY(-50%)}
+.vale:before{left:-10px}.vale:after{right:-10px}
+.vale b{display:block;font-family:Fraunces,serif;color:var(--red);letter-spacing:.25em;font-size:13px}
+.vale p{font-family:Fraunces,serif;font-size:21px;margin:8px 0 10px;color:var(--ink)}
+.stamp{display:inline-block;border:2px solid var(--pine2);color:var(--pine2);transform:rotate(-8deg);padding:3px 12px;font-weight:700;font-size:12px;letter-spacing:.1em;border-radius:4px}
+.audio{background:linear-gradient(135deg,var(--pine2),var(--pine));color:var(--cream);border-radius:16px;padding:14px;margin:10px 0;font-weight:600}
+.audio audio{width:100%;margin-top:10px}
+iframe{border:0;border-radius:12px;width:100%;height:152px;margin:8px 0}
+.sig{font-size:12px;letter-spacing:.08em;color:var(--red);margin-top:12px}
+.lockmsg{font-family:Caveat,cursive;font-size:28px;color:var(--wine);padding:10px 0}
+footer{text-align:center;color:#ffd6cf;font-size:12px;letter-spacing:.1em;margin-top:26px}
+.heart{position:fixed;font-size:22px;pointer-events:none;z-index:20;animation:up 1.6s ease-out forwards}
+@keyframes up{to{transform:translateY(-60vh) rotate(25deg);opacity:0}}
+@media(min-width:600px){.grid{grid-template-columns:repeat(5,1fr)}}
+</style></head><body><div class="snow"></div>
+<header><small>Calendario de Adviento</small><h1>Para Julia ♥</h1><p>31 días, 31 sorpresas</p><div class="orn">✦</div><div class="count" id="ct"></div></header>
+<div class="lights"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="board"><img src="../m/5027.jpg" alt=""><img src="../m/5017.jpg" alt=""><img src="../m/4923.jpg" alt=""></div>
+<div class="grid" id="g"></div>
+<footer>Hecho por Emiliano ♥</footer>
+<div class="modal" id="mo"><div class="card" id="cd"></div></div>
+<script src="../data.js?v=3"></script>
+<script>
+const PREVIEW=new URLSearchParams(location.search).has('preview');
+function today(){const s=new Date().toLocaleString('en-CA',{timeZone:'America/Mexico_City'}).slice(0,10);return s}
+function unlocked(d){if(PREVIEW)return true;const t=today();return t>='2026-12-'+String(d).padStart(2,'0')}
+const seen=JSON.parse(localStorage.getItem('jseen')||'[]');
+const g=document.getElementById('g');
+DAYS.forEach(([d,o])=>{const b=document.createElement('button');b.className='door'+(d==31?' big':'')+(unlocked(d)?(seen.includes(d)?' open':''):' locked');
+const t=today();if(t==='2026-12-'+String(d).padStart(2,'0'))b.classList.add('today');
+b.innerHTML=(unlocked(d)?'':'<i class="lk">🔒</i>')+'<span>'+(d==31?'31 ✨ Final':d==24?'24':d==12?'12':d)+'</span>';b.style.animationDelay=(d*25)+'ms';b.onclick=()=>{if(unlocked(d)&&!b.classList.contains('open')){b.classList.add('opening');hearts();setTimeout(()=>{b.classList.remove('opening');openD(d,o,b)},450)}else openD(d,o,b)};g.appendChild(b)});
+function openD(d,o,b){const c=document.getElementById('cd');let h='<button class="x" onclick="cl()">×</button>';
+const top='<div class="top"><div class="day">'+d+'</div><div class="mo">diciembre</div>'+(o.sp&&unlocked(d)?'<div class="tag">'+o.sp+'</div>':'')+'</div><div class="body">';h+=top;if(!unlocked(d)){h+='<p class="lockmsg">Todavía no, princesa 🙈<br>Esta se abre el '+d+' de diciembre.</p>'}
+else{if(!seen.includes(d)){seen.push(d);localStorage.setItem('jseen',JSON.stringify(seen))}b.classList.add('open');
+
+(o.p||[]).forEach(p=>h+='<div class="pol"><img src="../m/'+p+'.jpg" alt=""></div>');
+if(o.m)h+='<video src="../m/'+o.m+'.mp4" controls playsinline preload="metadata"></video>';
+if(o.s)h+='<iframe src="https://open.spotify.com/embed/track/'+o.s+'" allow="autoplay; clipboard-write; encrypted-media" loading="lazy"></iframe>';
+if(o.a)h+='<div class="audio">🎙️ Un audio para ti<audio controls preload="none" src="../m/'+o.a+'.m4a"></audio></div>';
+if(o.t)h+='<p class="msg">'+o.t+'</p>';
+if(o.v)h+='<div class="vale"><b>VALE POR</b><p>'+o.v+'</p><span class="stamp">¡PROMETIDO!</span></div>';
+h+='<p class="sig">HECHO POR EMILIANO ♥</p>'}h+='</div>';
+c.innerHTML=h;document.getElementById('mo').classList.add('on')}
+function cl(){document.getElementById('mo').classList.remove('on');document.querySelectorAll('#cd video,#cd audio').forEach(x=>x.pause())}
+document.getElementById('mo').onclick=e=>{if(e.target.id==='mo')cl()};
+
+function hearts(){for(let i=0;i<14;i++){const h=document.createElement('div');h.className='heart';h.textContent=['❤️','✨','🎄','💝'][i%4];h.style.left=(10+Math.random()*80)+'vw';h.style.top=(60+Math.random()*30)+'vh';h.style.animationDelay=(Math.random()*.4)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),2200)}}
+(function(){const t=today(),ct=document.getElementById('ct');if(t<'2026-12-01'){const d=Math.ceil((new Date('2026-12-01T00:00:00-06:00')-new Date())/864e5);ct.textContent='La primera puerta se abre en '+d+(d==1?' día':' días')+' ✨'}else if(t<='2026-12-31'){ct.textContent='Hoy toca la puerta '+(+t.slice(8))+' 🎁'}else ct.textContent='Te amo, princesa ♥'})();
+</script></body></html>
