@@ -68,9 +68,13 @@ h1{text-shadow:0 2px 12px #0006;font-size:38px}
 .heart{position:fixed;font-size:22px;pointer-events:none;z-index:20;animation:up 1.6s ease-out forwards}
 @keyframes up{to{transform:translateY(-60vh) rotate(25deg);opacity:0}}
 @media(min-width:600px){.grid{grid-template-columns:repeat(5,1fr)}}
+.grid{grid-auto-flow:dense}
+.door span{background:#0000004d;border-radius:10px;padding:2px 8px;font-size:20px}
+.door:nth-child(3n) span{background:#fff6e6e6;color:#7a1622;text-shadow:none}
+.door.open span{background:none}
 </style></head><body><div class="snow"></div>
 <header><small>Calendario de Adviento</small><h1>Para Julia ♥</h1><p>31 días, 31 sorpresas</p><div class="count" id="ct"></div></header>
-<div class="lights"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="board"><img src="m/5027.jpg" alt=""><img src="m/4052.jpg" alt=""><img src="m/4898.jpg" alt=""></div>
+<div class="lights"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="board"><img src="m/5027.jpg" alt=""><img src="m/5017.jpg" alt=""><img src="m/4923.jpg" alt=""></div>
 <div class="grid" id="g"></div>
 <footer>Hecho por Emiliano ♥</footer>
 <div class="modal" id="mo"><div class="card" id="cd"></div></div>
