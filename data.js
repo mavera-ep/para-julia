@@ -4,7 +4,7 @@ const DAYS=[
 [3,{p:["3863"],t:"Este día te di mi hoodie. Te queda mejor a ti que a mí 🤍"}],
 [4,{a:"a1",t:"Dale play. Es solo para ti 🎧"}],
 [5,{s:"07WCohBhzssWD7f39LKBIS",n:"Colgando en tus manos",t:"Nuestra canción. Cada vez que la oigo pienso en ti."}],
-[6,{v:"una película donde tú eliges, aunque sea romántica 🍿"}],
+[6,{v:"una película donde tú eliges 🍿"}],
 [7,{p:["5017"],t:"Mis cachetitos favoritos del mundo."}],
 [8,{p:["5071"],t:"Los criminales más guapos de la CDMX 😂"}],
 [9,{a:"a2",t:"¡Buenos días, princesa! Dale play ☀️"}],
@@ -27,7 +27,7 @@ const DAYS=[
 [26,{p:["5313"],t:"Gracias por aguantarme y quererme así."}],
 [27,{sp:"9 meses",p:["4278","4275"],m:"v4279",t:"Hoy cumplimos 9 meses. El 27 de marzo te pedí ser mi novia, la mejor pregunta que he hecho ❤️"}],
 [28,{a:"a5",t:"Casi se acaba el año. Escúchame 🎧"}],
-[29,{v:"un desayuno juntos, yo invito 🥞"}],
+[29,{v:"un desayuno juntos 🥞"}],
 [30,{p:["6013"],t:"Un año lleno de ti. Va por muchos más."}],
 [31,{sp:"El gran final",p:["4923"],a:"a6",v:"una cena especial, solo tú y yo, donde tú quieras 🥂✨",t:"Feliz fin de año, princesa hermosa. Te amo con todo."}]
 ];
